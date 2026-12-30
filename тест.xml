@@ -1,0 +1,379 @@
+{\rtf1\ansi\ansicpg1251\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier;}
+{\colortbl;\red255\green255\blue255;\red255\green255\blue255;}
+{\*\expandedcolortbl;;\cssrgb\c100000\c100000\c100000;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh13200\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs26 \cf2 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>\
+<ns8:cpElectronicContract schemeVersion="16.3" xmlns="http://zakupki.gov.ru/oos/CPtypes/1" xmlns:ns6="http://zakupki.gov.ru/oos/KOTypes/1" xmlns:ns5="http://zakupki.gov.ru/oos/EPtypes/1" xmlns:ns8="http://zakupki.gov.ru/oos/printform/1" xmlns:ns7="http://zakupki.gov.ru/oos/CETypes/1" xmlns:ns2="http://zakupki.gov.ru/oos/common/1" xmlns:ns4="http://zakupki.gov.ru/oos/types/1" xmlns:ns3="http://zakupki.gov.ru/oos/base/1">\
+    <versionNumber>1</versionNumber>\
+    <contractNumber>2026-15</contractNumber>\
+    <docType>1</docType>\
+    <mainDocInfo>\
+        <id>64760431</id>\
+    </mainDocInfo>\
+    <customerInfo>\
+        <ns2:regNum>01562000099</ns2:regNum>\
+        <ns2:consRegistryNum>57208213</ns2:consRegistryNum>\
+        <ns2:fullName>\uc0\u1052 \u1048 \u1053 \u1048 \u1057 \u1058 \u1045 \u1056 \u1057 \u1058 \u1042 \u1054  \u1055 \u1054  \u1056 \u1045 \u1043 \u1059 \u1051 \u1048 \u1056 \u1054 \u1042 \u1040 \u1053 \u1048 \u1070  \u1050 \u1054 \u1053 \u1058 \u1056 \u1040 \u1050 \u1058 \u1053 \u1054 \u1049  \u1057 \u1048 \u1057 \u1058 \u1045 \u1052 \u1067  \u1042  \u1057 \u1060 \u1045 \u1056 \u1045  \u1047 \u1040 \u1050 \u1059 \u1055 \u1054 \u1050  \u1055 \u1045 \u1056 \u1052 \u1057 \u1050 \u1054 \u1043 \u1054  \u1050 \u1056 \u1040 \u1071 </ns2:fullName>\
+        <ns2:shortName>\uc0\u1052 \u1048 \u1053 \u1048 \u1057 \u1058 \u1045 \u1056 \u1057 \u1058 \u1042 \u1054  \u1047 \u1040 \u1050 \u1059 \u1055 \u1054 \u1050  \u1055 \u1045 \u1056 \u1052 \u1057 \u1050 \u1054 \u1043 \u1054  \u1050 \u1056 \u1040 \u1071 </ns2:shortName>\
+        <ns2:postAddress>614015, \uc0\u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1080 \u1081  \u1082 \u1088 \u1072 \u1081 , \u1055 \u1077 \u1088 \u1084 \u1100 , \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1080 \u1081  \u1082 \u1088 \u1072 \u1081  \u1088 \u1077 \u1075 \u1080 \u1086 \u1085 , \u1055 \u1077 \u1088 \u1084 \u1100  \u1075 \u1086 \u1088 \u1086 \u1076 , \u1055 \u1077 \u1090 \u1088 \u1086 \u1087 \u1072 \u1074 \u1083 \u1086 \u1074 \u1089 \u1082 \u1072 \u1103  \u1091 \u1083 \u1080 \u1094 \u1072 , \u1076 \u1086 \u1084  56</ns2:postAddress>\
+        <ns2:factAddress>\uc0\u1056 \u1086 \u1089 \u1089 \u1080 \u1081 \u1089 \u1082 \u1072 \u1103  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1094 \u1080 \u1103 , 614000, \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1080 \u1081  \u1082 \u1088 \u1072 \u1081 , \u1055 \u1077 \u1088 \u1084 \u1100  \u1075 , \u1055 \u1077 \u1090 \u1088 \u1086 \u1087 \u1072 \u1074 \u1083 \u1086 \u1074 \u1089 \u1082 \u1072 \u1103  \u1091 \u1083 , \u1044 . 56</ns2:factAddress>\
+        <ns2:INN>5902293851</ns2:INN>\
+        <ns2:KPP>590201001</ns2:KPP>\
+        <OKOPFInfo>\
+            <ns3:code>75204</ns3:code>\
+            <ns3:singularName>\uc0\u1043 \u1086 \u1089 \u1091 \u1076 \u1072 \u1088 \u1089 \u1090 \u1074 \u1077 \u1085 \u1085 \u1099 \u1077  \u1082 \u1072 \u1079 \u1077 \u1085 \u1085 \u1099 \u1077  \u1091 \u1095 \u1088 \u1077 \u1078 \u1076 \u1077 \u1085 \u1080 \u1103  \u1089 \u1091 \u1073 \u1098 \u1077 \u1082 \u1090 \u1086 \u1074  \u1056 \u1086 \u1089 \u1089 \u1080 \u1081 \u1089 \u1082 \u1086 \u1081  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1094 \u1080 \u1080 </ns3:singularName>\
+        </OKOPFInfo>\
+        <contactPersonInfo>\
+            <ns2:lastName>\uc0\u1041 \u1072 \u1090 \u1072 \u1083 \u1086 \u1074 \u1072 </ns2:lastName>\
+            <ns2:firstName>\uc0\u1054 \u1082 \u1089 \u1072 \u1085 \u1072 </ns2:firstName>\
+            <ns2:middleName>\uc0\u1042 \u1083 \u1072 \u1076 \u1080 \u1084 \u1080 \u1088 \u1086 \u1074 \u1085 \u1072 </ns2:middleName>\
+        </contactPersonInfo>\
+        <email>ovbatalova@mrks.permkrai.ru</email>\
+        <contactPhone>8-342-2375009</contactPhone>\
+        <customerAccountsDetailsInfo>\
+            <customerAccountDetailsInfo>\
+                <ns2:sid>283405664</ns2:sid>\
+                <ns2:externalSid>e2ea80cd-daef-43ab-b6ef-af8687804c27</ns2:externalSid>\
+                <ns2:accountType>02</ns2:accountType>\
+                <ns2:personalAccountNumber>028331014</ns2:personalAccountNumber>\
+                <ns2:creditOrgName>\uc0\u1059 \u1060 \u1050  \u1087 \u1086  \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1086 \u1084 \u1091  \u1082 \u1088 \u1072 \u1102 </ns2:creditOrgName>\
+                <ns2:detailsCreditOrgText>\uc0\u1054 \u1050 \u1062  \u8470  3 \u1059 \u1043 \u1059  \u1041 \u1072 \u1085 \u1082 \u1072  \u1056 \u1086 \u1089 \u1089 \u1080 \u1080  // \u1059 \u1060 \u1050  \u1087 \u1086  \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1086 \u1084 \u1091  \u1082 \u1088 \u1072 \u1102 , \u1075 . \u1055 \u1077 \u1088 \u1084 \u1100 </ns2:detailsCreditOrgText>\
+                <ns2:bankAccountNumber>03221643570000005600</ns2:bankAccountNumber>\
+                <ns2:bik>015773997</ns2:bik>\
+                <ns2:corrAccountNumber>40102810145370000048</ns2:corrAccountNumber>\
+            </customerAccountDetailsInfo>\
+        </customerAccountsDetailsInfo>\
+    </customerInfo>\
+    <participantInfo>\
+        <legalEntityRFInfo>\
+            <fullName>\uc0\u1054 \u1041 \u1065 \u1045 \u1057 \u1058 \u1042 \u1054  \u1057  \u1054 \u1043 \u1056 \u1040 \u1053 \u1048 \u1063 \u1045 \u1053 \u1053 \u1054 \u1049  \u1054 \u1058 \u1042 \u1045 \u1058 \u1057 \u1058 \u1042 \u1045 \u1053 \u1053 \u1054 \u1057 \u1058 \u1068 \u1070  "\u1053 \u1054 \u1042 \u1054 -\u1051 \u1071 \u1044 \u1054 \u1042 \u1057 \u1050 \u1048 \u1049  \u1048 \u1057 \u1058 \u1054 \u1063 \u1053 \u1048 \u1050 "</fullName>\
+            <shortName>\uc0\u1054 \u1054 \u1054  "\u1053 \u1054 \u1042 \u1054 -\u1051 \u1071 \u1044 \u1054 \u1042 \u1057 \u1050 \u1048 \u1049  \u1048 \u1057 \u1058 \u1054 \u1063 \u1053 \u1048 \u1050 "</shortName>\
+            <INN>5903042924</INN>\
+            <KPP>590401001</KPP>\
+            <factAddress>614105, \uc0\u1055 \u1045 \u1056 \u1052 \u1057 \u1050 \u1048 \u1049  \u1050 \u1056 \u1040 \u1049 , \u1043 . \u1055 \u1045 \u1056 \u1052 \u1068 , \u1059 \u1051 . 40-\u1051 \u1045 \u1058 \u1048 \u1071  \u1055 \u1054 \u1041 \u1045 \u1044 \u1067  (\u1053 \u1054 \u1042 \u1067 \u1045  \u1051 \u1071 \u1044 \u1067  \u1052 \u1050 \u1056 .), \u1044 . 2</factAddress>\
+            <postAddress>614105, \uc0\u1050 \u1056 \u1040 \u1049  \u1055 \u1045 \u1056 \u1052 \u1057 \u1050 \u1048 \u1049 , \u1043  \u1055 \u1045 \u1056 \u1052 \u1068 , - \u1053 \u1054 \u1042 \u1067 \u1045  \u1051 \u1071 \u1044 \u1067 , \u1059 \u1051  40 \u1051 \u1045 \u1058  \u1055 \u1054 \u1041 \u1045 \u1044 \u1067 , 2</postAddress>\
+            <email>mzh@voda59.ru</email>\
+            <contactPhone>7 3422357575</contactPhone>\
+            <informationPersonsInfo>\
+                <informationPersonInfo>\
+                    <nameInfo>\
+                        <ns2:lastName>\uc0\u1042 \u1040 \u1057 \u1048 \u1051 \u1068 \u1045 \u1042 </ns2:lastName>\
+                        <ns2:firstName>\uc0\u1040 \u1053 \u1044 \u1056 \u1045 \u1049 </ns2:firstName>\
+                        <ns2:middleName>\uc0\u1042 \u1040 \u1057 \u1048 \u1051 \u1068 \u1045 \u1042 \u1048 \u1063 </ns2:middleName>\
+                    </nameInfo>\
+                    <INN>590583757746</INN>\
+                    <position>\uc0\u1043 \u1045 \u1053 \u1045 \u1056 \u1040 \u1051 \u1068 \u1053 \u1067 \u1049  \u1044 \u1048 \u1056 \u1045 \u1050 \u1058 \u1054 \u1056 </position>\
+                </informationPersonInfo>\
+            </informationPersonsInfo>\
+        </legalEntityRFInfo>\
+        <contractorRegistryNum>19273367</contractorRegistryNum>\
+        <participantAccountsDetailsInfo>\
+            <electronicContractAccountsDetailsInfo>\
+                <electronicContractAccountDetailsInfo>\
+                    <ns2:sid>283405665</ns2:sid>\
+                    <ns2:externalSid>238fae7b-4ab8-4c7a-b716-dc1e5be2e996</ns2:externalSid>\
+                    <ns2:accountType>03</ns2:accountType>\
+                    <ns2:creditOrgName>\uc0\u1042 \u1054 \u1051 \u1043 \u1054 -\u1042 \u1071 \u1058 \u1057 \u1050 \u1048 \u1049  \u1041 \u1040 \u1053 \u1050  \u1055 \u1040 \u1054  \u1057 \u1041 \u1045 \u1056 \u1041 \u1040 \u1053 \u1050 </ns2:creditOrgName>\
+                    <ns2:detailsCreditOrgText>\uc0\u1042 \u1054 \u1051 \u1043 \u1054 -\u1042 \u1071 \u1058 \u1057 \u1050 \u1048 \u1049  \u1041 \u1040 \u1053 \u1050  \u1055 \u1040 \u1054  \u1057 \u1041 \u1045 \u1056 \u1041 \u1040 \u1053 \u1050 , \u1075 . \u1053 \u1080 \u1078 \u1085 \u1080 \u1081  \u1053 \u1086 \u1074 \u1075 \u1086 \u1088 \u1086 \u1076 </ns2:detailsCreditOrgText>\
+                    <ns2:bankAccountNumber>40702810649490152421</ns2:bankAccountNumber>\
+                    <ns2:bik>042202603</ns2:bik>\
+                    <ns2:corrAccountNumber>30101810900000000603</ns2:corrAccountNumber>\
+                    <ns2:counterparty160Name>\uc0\u1054 \u1054 \u1054  "\u1053 \u1054 \u1042 \u1054 -\u1051 \u1071 \u1044 \u1054 \u1042 \u1057 \u1050 \u1048 \u1049  \u1048 \u1057 \u1058 \u1054 \u1063 \u1053 \u1048 \u1050 "</ns2:counterparty160Name>\
+                    <organizationType>L</organizationType>\
+                </electronicContractAccountDetailsInfo>\
+            </electronicContractAccountsDetailsInfo>\
+        </participantAccountsDetailsInfo>\
+    </participantInfo>\
+    <foundationInfo>\
+        <placingWay>\
+            <ns3:code>EA20</ns3:code>\
+            <ns3:name>\uc0\u1069 \u1083 \u1077 \u1082 \u1090 \u1088 \u1086 \u1085 \u1085 \u1099 \u1081  \u1072 \u1091 \u1082 \u1094 \u1080 \u1086 \u1085 </ns3:name>\
+        </placingWay>\
+        <purchaseCode>262590229385159020100100050010000244</purchaseCode>\
+        <purchaseNumber>0356500001426010604</purchaseNumber>\
+        <protocolInfo>\
+            <name>\uc0\u1055 \u1088 \u1086 \u1090 \u1086 \u1082 \u1086 \u1083  \u1087 \u1086 \u1076 \u1074 \u1077 \u1076 \u1077 \u1085 \u1080 \u1103  \u1080 \u1090 \u1086 \u1075 \u1086 \u1074  \u1086 \u1087 \u1088 \u1077 \u1076 \u1077 \u1083 \u1077 \u1085 \u1080 \u1103  \u1087 \u1086 \u1089 \u1090 \u1072 \u1074 \u1097 \u1080 \u1082 \u1072  (\u1087 \u1086 \u1076 \u1088 \u1103 \u1076 \u1095 \u1080 \u1082 \u1072 , \u1080 \u1089 \u1087 \u1086 \u1083 \u1085 \u1080 \u1090 \u1077 \u1083 \u1103 )</name>\
+            <number>\uc0\u1048 \u1069 \u1040 1</number>\
+            <publishDTInEIS>2026-12-08T00:00:00.000+03:00</publishDTInEIS>\
+        </protocolInfo>\
+    </foundationInfo>\
+    <contractSubjectInfo>\
+        <contractSubject>\uc0\u1055 \u1086 \u1089 \u1090 \u1072 \u1074 \u1082 \u1072  \u1074 \u1086 \u1076 \u1099  \u1087 \u1080 \u1090 \u1100 \u1077 \u1074 \u1086 \u1081  \u1091 \u1087 \u1072 \u1082 \u1086 \u1074 \u1072 \u1085 \u1085 \u1086 \u1081 </contractSubject>\
+        <productsInfo>\
+            <productsInfoElectronicContract>\
+                <productInfo>\
+                    <sid>217302089</sid>\
+                    <externalSid>6b85cdb2-6487-465b-9699-aad086fabb8a</externalSid>\
+                    <protocolObjectSid>146528946</protocolObjectSid>\
+                    <purchaseObjectSid>229301889</purchaseObjectSid>\
+                    <purchaseObjectExternalSid>89aebb2a-eba8-4f38-bd1b-9059eabafa46</purchaseObjectExternalSid>\
+                    <indexNum>1</indexNum>\
+                    <name>\uc0\u1042 \u1086 \u1076 \u1072  \u1087 \u1080 \u1090 \u1100 \u1077 \u1074 \u1072 \u1103  \u1091 \u1087 \u1072 \u1082 \u1086 \u1074 \u1072 \u1085 \u1085 \u1072 \u1103 </name>\
+                    <OKPD2Info>\
+                        <ns3:OKPDCode>11.07.11.121</ns3:OKPDCode>\
+                        <ns3:OKPDName>\uc0\u1042 \u1086 \u1076 \u1099  \u1087 \u1088 \u1080 \u1088 \u1086 \u1076 \u1085 \u1099 \u1077  \u1087 \u1080 \u1090 \u1100 \u1077 \u1074 \u1099 \u1077  \u1091 \u1087 \u1072 \u1082 \u1086 \u1074 \u1072 \u1085 \u1085 \u1099 \u1077  \u1085 \u1077 \u1075 \u1072 \u1079 \u1080 \u1088 \u1086 \u1074 \u1072 \u1085 \u1085 \u1099 \u1077 </ns3:OKPDName>\
+                    </OKPD2Info>\
+                    <KTRUInfo>\
+                        <ns3:code>11.07.11.000-00000002</ns3:code>\
+                        <ns3:name>\uc0\u1042 \u1086 \u1076 \u1072  \u1087 \u1080 \u1090 \u1100 \u1077 \u1074 \u1072 \u1103  \u1091 \u1087 \u1072 \u1082 \u1086 \u1074 \u1072 \u1085 \u1085 \u1072 \u1103 </ns3:name>\
+                        <ns3:versionId>354201</ns3:versionId>\
+                        <ns3:versionNumber>4</ns3:versionNumber>\
+                        <characteristics>\
+                            <characteristicsUsingReferenceInfo>\
+                                <ns2:sid>478528277</ns2:sid>\
+                                <ns2:externalSid>1c125d6b-32ac-4c01-857c-38b3d0b038b1</ns2:externalSid>\
+                                <ns2:notificationSid>345202294</ns2:notificationSid>\
+                                <ns2:notificationExternalSid>6cfeb2ee-011f-42ff-bf2d-ecace0c74b3d</ns2:notificationExternalSid>\
+                                <ns2:code>afb385a6-6</ns2:code>\
+                                <ns2:name>\uc0\u1054 \u1073 \u1098 \u1077 \u1084 </ns2:name>\
+                                <ns2:type>2</ns2:type>\
+                                <ns2:kind>2</ns2:kind>\
+                                <ns2:values>\
+                                    <ns2:value>\
+                                        <ns2:sid>529693897</ns2:sid>\
+                                        <ns2:externalSid>03b051bf-3449-4e5b-9912-582ed0ca7b92</ns2:externalSid>\
+                                        <ns2:notificationSid>446155060</ns2:notificationSid>\
+                                        <ns2:notificationExternalSid>68d652c7-92b0-44ce-998d-eb7132545145</ns2:notificationExternalSid>\
+                                        <ns2:codeCharacteristicValue>309d3058-7</ns2:codeCharacteristicValue>\
+                                        <ns2:OKEI>\
+                                            <ns3:code>112</ns3:code>\
+                                            <ns3:nationalCode>\uc0\u1051 ; \u1044 \u1052 3</ns3:nationalCode>\
+                                            <ns3:name>\uc0\u1051 \u1080 \u1090 \u1088 ; \u1082 \u1091 \u1073 \u1080 \u1095 \u1077 \u1089 \u1082 \u1080 \u1081  \u1076 \u1077 \u1094 \u1080 \u1084 \u1077 \u1090 \u1088 </ns3:name>\
+                                        </ns2:OKEI>\
+                                        <ns2:valueFormat>N</ns2:valueFormat>\
+                                        <ns2:valueSet>\
+                                            <ns2:concreteValue>19</ns2:concreteValue>\
+                                        </ns2:valueSet>\
+                                    </ns2:value>\
+                                </ns2:values>\
+                            </characteristicsUsingReferenceInfo>\
+                            <characteristicsUsingReferenceInfo>\
+                                <ns2:sid>478528279</ns2:sid>\
+                                <ns2:externalSid>9d66f464-62d0-4b1f-a1f8-e2cc32f379ef</ns2:externalSid>\
+                                <ns2:notificationSid>345202292</ns2:notificationSid>\
+                                <ns2:notificationExternalSid>c504df9b-d3ca-43f9-8251-91a8a5efcac2</ns2:notificationExternalSid>\
+                                <ns2:code>a99f8b88-e</ns2:code>\
+                                <ns2:name>\uc0\u1058 \u1080 \u1087  \u1074 \u1086 \u1076 \u1099  \u1087 \u1080 \u1090 \u1100 \u1077 \u1074 \u1086 \u1081  \u1087 \u1086  \u1089 \u1090 \u1077 \u1087 \u1077 \u1085 \u1080  \u1075 \u1072 \u1079 \u1072 \u1094 \u1080 \u1080 </ns2:name>\
+                                <ns2:type>1</ns2:type>\
+                                <ns2:kind>2</ns2:kind>\
+                                <ns2:values>\
+                                    <ns2:value>\
+                                        <ns2:sid>529693899</ns2:sid>\
+                                        <ns2:externalSid>14a5efc4-f600-43eb-b5a4-d8e21e92de43</ns2:externalSid>\
+                                        <ns2:notificationSid>446155058</ns2:notificationSid>\
+                                        <ns2:notificationExternalSid>771633cc-8637-4f22-ba74-5c5313a8cb0c</ns2:notificationExternalSid>\
+                                        <ns2:codeCharacteristicValue>6198100c-d</ns2:codeCharacteristicValue>\
+                                        <ns2:qualityDescription>\uc0\u1053 \u1077 \u1075 \u1072 \u1079 \u1080 \u1088 \u1086 \u1074 \u1072 \u1085 \u1085 \u1072 \u1103 </ns2:qualityDescription>\
+                                    </ns2:value>\
+                                </ns2:values>\
+                            </characteristicsUsingReferenceInfo>\
+                            <characteristicsUsingReferenceInfo>\
+                                <ns2:sid>478528278</ns2:sid>\
+                                <ns2:externalSid>47685ed4-34f0-47ad-89f4-0fc3fe06bacc</ns2:externalSid>\
+                                <ns2:notificationSid>345202291</ns2:notificationSid>\
+                                <ns2:notificationExternalSid>c238a2ab-d4ba-43c5-abc5-e29d85c11180</ns2:notificationExternalSid>\
+                                <ns2:code>ce1a6bcf-3</ns2:code>\
+                                <ns2:name>\uc0\u1042 \u1080 \u1076  \u1074 \u1086 \u1076 \u1099 </ns2:name>\
+                                <ns2:type>1</ns2:type>\
+                                <ns2:kind>1</ns2:kind>\
+                                <ns2:values>\
+                                    <ns2:value>\
+                                        <ns2:sid>529693898</ns2:sid>\
+                                        <ns2:externalSid>caf4114f-cb10-44d7-9f7d-e31b1aa5f407</ns2:externalSid>\
+                                        <ns2:notificationSid>446155057</ns2:notificationSid>\
+                                        <ns2:notificationExternalSid>963f82b7-c826-498f-9252-5ba115c04ba3</ns2:notificationExternalSid>\
+                                        <ns2:codeCharacteristicValue>a0ca9929-c</ns2:codeCharacteristicValue>\
+                                        <ns2:qualityDescription>\uc0\u1055 \u1080 \u1090 \u1100 \u1077 \u1074 \u1072 \u1103 </ns2:qualityDescription>\
+                                    </ns2:value>\
+                                </ns2:values>\
+                            </characteristicsUsingReferenceInfo>\
+                            <characteristicsUsingReferenceInfo>\
+                                <ns2:sid>478528280</ns2:sid>\
+                                <ns2:externalSid>3dadfa82-e7d5-4e67-9abe-04ddf9fc0b01</ns2:externalSid>\
+                                <ns2:notificationSid>345202293</ns2:notificationSid>\
+                                <ns2:notificationExternalSid>d67e6ba6-cd8a-4da5-850b-1710bdef7e09</ns2:notificationExternalSid>\
+                                <ns2:code>1f717e43-1</ns2:code>\
+                                <ns2:name>\uc0\u1058 \u1080 \u1087  \u1074 \u1086 \u1076 \u1099  \u1087 \u1080 \u1090 \u1100 \u1077 \u1074 \u1086 \u1081 </ns2:name>\
+                                <ns2:type>1</ns2:type>\
+                                <ns2:kind>2</ns2:kind>\
+                                <ns2:values>\
+                                    <ns2:value>\
+                                        <ns2:sid>529693900</ns2:sid>\
+                                        <ns2:externalSid>e6265ea7-849b-496a-bdbb-b727e4253c72</ns2:externalSid>\
+                                        <ns2:notificationSid>446155059</ns2:notificationSid>\
+                                        <ns2:notificationExternalSid>266c6b3f-4e96-49b8-9ed7-4b4b76b1d5c0</ns2:notificationExternalSid>\
+                                        <ns2:codeCharacteristicValue>f35abca4-5</ns2:codeCharacteristicValue>\
+                                        <ns2:qualityDescription>\uc0\u1055 \u1088 \u1080 \u1088 \u1086 \u1076 \u1085 \u1072 \u1103 </ns2:qualityDescription>\
+                                    </ns2:value>\
+                                </ns2:values>\
+                            </characteristicsUsingReferenceInfo>\
+                        </characteristics>\
+                    </KTRUInfo>\
+                    <hierarchyType>ND</hierarchyType>\
+                    <type>PRODUCT</type>\
+                    <OKEIInfo>\
+                        <ns3:code>796</ns3:code>\
+                        <ns3:nationalCode>\uc0\u1064 \u1058 </ns3:nationalCode>\
+                        <ns3:name>\uc0\u1064 \u1090 \u1091 \u1082 \u1072 </ns3:name>\
+                    </OKEIInfo>\
+                    <price>199.45</price>\
+                    <originCountryInfo>\
+                        <ns3:countryCode>643</ns3:countryCode>\
+                        <ns3:countryFullName>\uc0\u1056 \u1086 \u1089 \u1089 \u1080 \u1081 \u1089 \u1082 \u1072 \u1103  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1094 \u1080 \u1103 </ns3:countryFullName>\
+                    </originCountryInfo>\
+                    <VATRateInfo>\
+                        <ns3:VATCode>R5</ns3:VATCode>\
+                        <ns3:VATName>5%</ns3:VATName>\
+                    </VATRateInfo>\
+                    <isProhibitionForeignPurchaseObjects>false</isProhibitionForeignPurchaseObjects>\
+                    <registrationNumbersInfo>\
+                        <ns2:registrationNumberInfo>\
+                            <ns2:sid>89999000000</ns2:sid>\
+                            <ns2:externalSid>0888a5d5-80c3-4526-b849-83258ca0597d</ns2:externalSid\
+                            <ns2:originCountryInfo>\
+                                <ns3:countryCode>643</ns3:countryCode>\
+                                <ns3:countryFullName>\uc0\u1056 \u1086 \u1089 \u1089 \u1080 \u1081 \u1089 \u1082 \u1072 \u1103  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1094 \u1080 \u1103 </ns3:countryFullName>\
+                            </ns2:originCountryInfo>\
+                            <ns2:registrationNumber>6789</ns2:registrationNumber>\
+                        </ns2:registrationNumberInfo>\
+                    </registrationNumbersInfo>\
+                </productInfo>\
+                <quantityUndefined>true</quantityUndefined>\
+            </productsInfoElectronicContract>\
+        </productsInfo>\
+    </contractSubjectInfo>\
+    <contractConditionsInfo>\
+        <contractExecutionTermsInfo>\
+            <notRelativeTermsInfo>\
+                <isFromConclusionDate>true</isFromConclusionDate>\
+                <endDate>2028-12-31</endDate>\
+            </notRelativeTermsInfo>\
+        </contractExecutionTermsInfo>\
+        <stagesInfo>\
+            <stageInfo>\
+                <sid>61005776</sid>\
+                <externalSid>93df8bbe-363c-483f-b8d0-edb7d8fe70e1</externalSid>\
+                <purchaseStageSid>23159291</purchaseStageSid>\
+                <purchaseStageExternalSid>14401883_0</purchaseStageExternalSid>\
+                <termsInfo>\
+                    <notRelativeTermsInfo>\
+                        <isFromConclusionDate>true</isFromConclusionDate>\
+                        <endDate>2028-12-31</endDate>\
+                    </notRelativeTermsInfo>\
+                </termsInfo>\
+                <paymentsSumInfo>\
+                    <paymentsSum>295936.00</paymentsSum>\
+                    <advancePaymentSumInfo>\
+                        <sum>0.00</sum>\
+                        <sumInPercents>0.0</sumInPercents>\
+                    </advancePaymentSumInfo>\
+                    <budgetFinancingsInfo>\
+                        <sid>78214090</sid>\
+                        <KBK>83301139100000090244</KBK>\
+                        <paymentYearsInfo>\
+                            <paymentYearInfo>\
+                                <paymentYear>2027</paymentYear>\
+                                <paymentSum>154401.00</paymentSum>\
+                            </paymentYearInfo>\
+                            <paymentYearInfo>\
+                                <paymentYear>2028</paymentYear>\
+                                <paymentSum>141535.00</paymentSum>\
+                            </paymentYearInfo>\
+                        </paymentYearsInfo>\
+                    </budgetFinancingsInfo>\
+                </paymentsSumInfo>\
+            </stageInfo>\
+        </stagesInfo>\
+        <deliveryPlaceInfo>\
+            <byGARInfo>\
+                <ns2:sid>48884005</ns2:sid>\
+                <ns2:countryInfo>\
+                    <ns3:countryCode>643</ns3:countryCode>\
+                    <ns3:countryFullName>\uc0\u1056 \u1086 \u1089 \u1089 \u1080 \u1081 \u1089 \u1082 \u1072 \u1103  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1094 \u1080 \u1103 </ns3:countryFullName>\
+                </ns2:countryInfo>\
+                <ns2:GARInfo>\
+                    <ns2:GARGuid>da01144e-2495-4618-95ec-5a1bb4578ba1</ns2:GARGuid>\
+                    <ns2:GARAddress>\uc0\u1082 \u1088 \u1072 \u1081  \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1080 \u1081 , \u1075 .\u1086 . \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1080 \u1081 , \u1075 . \u1055 \u1077 \u1088 \u1084 \u1100 , \u1091 \u1083 . \u1055 \u1077 \u1090 \u1088 \u1086 \u1087 \u1072 \u1074 \u1083 \u1086 \u1074 \u1089 \u1082 \u1072 \u1103 , \u1076 . 56</ns2:GARAddress>\
+                </ns2:GARInfo>\
+                <ns2:deliveryPlace>614000, \uc0\u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1080 \u1081  \u1082 \u1088 \u1072 \u1081 , \u1075 \u1086 \u1088 \u1086 \u1076  \u1055 \u1077 \u1088 \u1084 \u1100 , \u1091 \u1083 \u1080 \u1094 \u1072  \u1055 \u1077 \u1090 \u1088 \u1086 \u1087 \u1072 \u1074 \u1083 \u1086 \u1074 \u1089 \u1082 \u1072 \u1103 , \u1076 \u1086 \u1084  56</ns2:deliveryPlace>\
+            </byGARInfo>\
+        </deliveryPlaceInfo>\
+        <contractGuaranteeInfo>\
+            <isContractGuarantee>true</isContractGuarantee>\
+            <part>10.0</part>\
+            <amount>29593.60</amount>\
+            <procedureInfo>\uc0\u1054 \u1073 \u1077 \u1089 \u1087 \u1077 \u1095 \u1077 \u1085 \u1080 \u1077  \u1080 \u1089 \u1087 \u1086 \u1083 \u1085 \u1077 \u1085 \u1080 \u1103  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 \u1072  \u1087 \u1088 \u1077 \u1076 \u1086 \u1089 \u1090 \u1072 \u1074 \u1083 \u1103 \u1077 \u1090 \u1089 \u1103  \u1074  \u1087 \u1086 \u1088 \u1103 \u1076 \u1082 \u1077 , \u1089  \u1089 \u1086 \u1073 \u1083 \u1102 \u1076 \u1077 \u1085 \u1080 \u1077 \u1084  \u1090 \u1088 \u1077 \u1073 \u1086 \u1074 \u1072 \u1085 \u1080 \u1081 , \u1087 \u1088 \u1077 \u1076 \u1091 \u1089 \u1084 \u1086 \u1090 \u1088 \u1077 \u1085 \u1085 \u1099 \u1093  \u1089 \u1090 \u1072 \u1090 \u1100 \u1077 \u1081  96 \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1083 \u1100 \u1085 \u1086 \u1075 \u1086  \u1079 \u1072 \u1082 \u1086 \u1085 \u1072  \u8470  44-\u1060 \u1047 . \u1048 \u1089 \u1087 \u1086 \u1083 \u1085 \u1077 \u1085 \u1080 \u1077  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 \u1072  \u1084 \u1086 \u1078 \u1077 \u1090  \u1086 \u1073 \u1077 \u1089 \u1087 \u1077 \u1095 \u1080 \u1074 \u1072 \u1090 \u1100 \u1089 \u1103  \u1087 \u1088 \u1077 \u1076 \u1086 \u1089 \u1090 \u1072 \u1074 \u1083 \u1077 \u1085 \u1080 \u1077 \u1084  \u1085 \u1077 \u1079 \u1072 \u1074 \u1080 \u1089 \u1080 \u1084 \u1086 \u1081  \u1075 \u1072 \u1088 \u1072 \u1085 \u1090 \u1080 \u1080 , \u1089 \u1086 \u1086 \u1090 \u1074 \u1077 \u1090 \u1089 \u1090 \u1074 \u1091 \u1102 \u1097 \u1077 \u1081  \u1090 \u1088 \u1077 \u1073 \u1086 \u1074 \u1072 \u1085 \u1080 \u1103 \u1084  \u1089 \u1090 \u1072 \u1090 \u1100 \u1080  45 \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1083 \u1100 \u1085 \u1086 \u1075 \u1086  \u1079 \u1072 \u1082 \u1086 \u1085 \u1072  \u8470  44-\u1060 \u1047 , \u1080 \u1083 \u1080  \u1074 \u1085 \u1077 \u1089 \u1077 \u1085 \u1080 \u1077 \u1084  \u1076 \u1077 \u1085 \u1077 \u1078 \u1085 \u1099 \u1093  \u1089 \u1088 \u1077 \u1076 \u1089 \u1090 \u1074  \u1085 \u1072  \u1091 \u1082 \u1072 \u1079 \u1072 \u1085 \u1085 \u1099 \u1081  \u1079 \u1072 \u1082 \u1072 \u1079 \u1095 \u1080 \u1082 \u1086 \u1084  \u1089 \u1095 \u1077 \u1090 , \u1085 \u1072  \u1082 \u1086 \u1090 \u1086 \u1088 \u1086 \u1084  \u1074  \u1089 \u1086 \u1086 \u1090 \u1074 \u1077 \u1090 \u1089 \u1090 \u1074 \u1080 \u1080  \u1089  \u1079 \u1072 \u1082 \u1086 \u1085 \u1086 \u1076 \u1072 \u1090 \u1077 \u1083 \u1100 \u1089 \u1090 \u1074 \u1086 \u1084  \u1056 \u1086 \u1089 \u1089 \u1080 \u1081 \u1089 \u1082 \u1086 \u1081  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1094 \u1080 \u1080  \u1091 \u1095 \u1080 \u1090 \u1099 \u1074 \u1072 \u1102 \u1090 \u1089 \u1103  \u1086 \u1087 \u1077 \u1088 \u1072 \u1094 \u1080 \u1080  \u1089 \u1086  \u1089 \u1088 \u1077 \u1076 \u1089 \u1090 \u1074 \u1072 \u1084 \u1080 , \u1087 \u1086 \u1089 \u1090 \u1091 \u1087 \u1072 \u1102 \u1097 \u1080 \u1084 \u1080  \u1079 \u1072 \u1082 \u1072 \u1079 \u1095 \u1080 \u1082 \u1091 . \u1057 \u1087 \u1086 \u1089 \u1086 \u1073  \u1086 \u1073 \u1077 \u1089 \u1087 \u1077 \u1095 \u1077 \u1085 \u1080 \u1103  \u1080 \u1089 \u1087 \u1086 \u1083 \u1085 \u1077 \u1085 \u1080 \u1103  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 \u1072 , \u1089 \u1088 \u1086 \u1082  \u1076 \u1077 \u1081 \u1089 \u1090 \u1074 \u1080 \u1103  \u1085 \u1077 \u1079 \u1072 \u1074 \u1080 \u1089 \u1080 \u1084 \u1086 \u1081  \u1075 \u1072 \u1088 \u1072 \u1085 \u1090 \u1080 \u1080  \u1086 \u1087 \u1088 \u1077 \u1076 \u1077 \u1083 \u1103 \u1102 \u1090 \u1089 \u1103  \u1074  \u1089 \u1086 \u1086 \u1090 \u1074 \u1077 \u1090 \u1089 \u1090 \u1074 \u1080 \u1080  \u1089  \u1090 \u1088 \u1077 \u1073 \u1086 \u1074 \u1072 \u1085 \u1080 \u1103 \u1084 \u1080  \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1083 \u1100 \u1085 \u1086 \u1075 \u1086  \u1079 \u1072 \u1082 \u1086 \u1085 \u1072  \u8470  44-\u1060 \u1047  \u1091 \u1095 \u1072 \u1089 \u1090 \u1085 \u1080 \u1082 \u1086 \u1084  \u1079 \u1072 \u1082 \u1091 \u1087 \u1082 \u1080 , \u1089  \u1082 \u1086 \u1090 \u1086 \u1088 \u1099 \u1084  \u1079 \u1072 \u1082 \u1083 \u1102 \u1095 \u1072 \u1077 \u1090 \u1089 \u1103  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 , \u1089 \u1072 \u1084 \u1086 \u1089 \u1090 \u1086 \u1103 \u1090 \u1077 \u1083 \u1100 \u1085 \u1086 . \u1055 \u1088 \u1080  \u1101 \u1090 \u1086 \u1084  \u1089 \u1088 \u1086 \u1082  \u1076 \u1077 \u1081 \u1089 \u1090 \u1074 \u1080 \u1103  \u1085 \u1077 \u1079 \u1072 \u1074 \u1080 \u1089 \u1080 \u1084 \u1086 \u1081  \u1075 \u1072 \u1088 \u1072 \u1085 \u1090 \u1080 \u1080  \u1076 \u1086 \u1083 \u1078 \u1077 \u1085  \u1087 \u1088 \u1077 \u1074 \u1099 \u1096 \u1072 \u1090 \u1100  \u1087 \u1088 \u1077 \u1076 \u1091 \u1089 \u1084 \u1086 \u1090 \u1088 \u1077 \u1085 \u1085 \u1099 \u1081  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 \u1086 \u1084  \u1089 \u1088 \u1086 \u1082  \u1080 \u1089 \u1087 \u1086 \u1083 \u1085 \u1077 \u1085 \u1080 \u1103  \u1086 \u1073 \u1103 \u1079 \u1072 \u1090 \u1077 \u1083 \u1100 \u1089 \u1090 \u1074 , \u1082 \u1086 \u1090 \u1086 \u1088 \u1099 \u1077  \u1076 \u1086 \u1083 \u1078 \u1085 \u1099  \u1073 \u1099 \u1090 \u1100  \u1086 \u1073 \u1077 \u1089 \u1087 \u1077 \u1095 \u1077 \u1085 \u1099  \u1090 \u1072 \u1082 \u1086 \u1081  \u1085 \u1077 \u1079 \u1072 \u1074 \u1080 \u1089 \u1080 \u1084 \u1086 \u1081  \u1075 \u1072 \u1088 \u1072 \u1085 \u1090 \u1080 \u1077 \u1081 , \u1085 \u1077  \u1084 \u1077 \u1085 \u1077 \u1077  \u1095 \u1077 \u1084  \u1085 \u1072  \u1086 \u1076 \u1080 \u1085  \u1084 \u1077 \u1089 \u1103 \u1094 , \u1074  \u1090 \u1086 \u1084  \u1095 \u1080 \u1089 \u1083 \u1077  \u1074  \u1089 \u1083 \u1091 \u1095 \u1072 \u1077  \u1077 \u1075 \u1086  \u1080 \u1079 \u1084 \u1077 \u1085 \u1077 \u1085 \u1080 \u1103  \u1074  \u1089 \u1086 \u1086 \u1090 \u1074 \u1077 \u1090 \u1089 \u1090 \u1074 \u1080 \u1080  \u1089 \u1086  \u1089 \u1090 \u1072 \u1090 \u1100 \u1077 \u1081  95 \u1060 \u1077 \u1076 \u1077 \u1088 \u1072 \u1083 \u1100 \u1085 \u1086 \u1075 \u1086  \u1079 \u1072 \u1082 \u1086 \u1085 \u1072  \u8470  44-\u1060 \u1047 </procedureInfo>\
+            <isAntidumping>true</isAntidumping>\
+        </contractGuaranteeInfo>\
+        <otherConditionsInfo>\
+            <oneSideRejection>true</oneSideRejection>\
+        </otherConditionsInfo>\
+        <isExecutionStagesTerms>true</isExecutionStagesTerms>\
+    </contractConditionsInfo>\
+    <contractFinancingInfo>\
+        <financingSourcesInfo>\
+            <budgetFinancingsInfo>\
+                <budgetInfo>\
+                    <ns3:code>56020359</ns3:code>\
+                    <ns3:name>\uc0\u1041 \u1102 \u1076 \u1078 \u1077 \u1090  \u1055 \u1077 \u1088 \u1084 \u1089 \u1082 \u1086 \u1075 \u1086  \u1082 \u1088 \u1072 \u1103 </ns3:name>\
+                </budgetInfo>\
+                <budgetLevel>20</budgetLevel>\
+            </budgetFinancingsInfo>\
+            <bankSupportContractRequiredInfo>\
+                <ns2:bankSupportContractRequired>false</ns2:bankSupportContractRequired>\
+            </bankSupportContractRequiredInfo>\
+        </financingSourcesInfo>\
+        <contractPriceInfo>\
+            <priceType>MP</priceType>\
+            <price>295936.00</price>\
+            <currencyInfo>\
+                <ns3:code>RUB</ns3:code>\
+                <ns3:name>\uc0\u1056 \u1054 \u1057 \u1057 \u1048 \u1049 \u1057 \u1050 \u1048 \u1049  \u1056 \u1059 \u1041 \u1051 \u1068 </ns3:name>\
+            </currencyInfo>\
+        </contractPriceInfo>\
+        <paymentProcedureInfo>\
+            <holdCashCondition>false</holdCashCondition>\
+            <amountsReducedByTaxes>false</amountsReducedByTaxes>\
+        </paymentProcedureInfo>\
+        <paymentsInfo>\
+            <paymentYearsInfo>\
+                <paymentYearInfo>\
+                    <paymentYear>2027</paymentYear>\
+                    <paymentSum>154401.00</paymentSum>\
+                </paymentYearInfo>\
+                <paymentYearInfo>\
+                    <paymentYear>2028</paymentYear>\
+                    <paymentSum>141535.00</paymentSum>\
+                </paymentYearInfo>\
+                <paymentsSum>295936.00</paymentsSum>\
+            </paymentYearsInfo>\
+        </paymentsInfo>\
+    </contractFinancingInfo>\
+    <attachmentsInfo>\
+        <attachmentInfo>\
+            <publishedContentId>01A25A8E722C7626865CF097947BDAB2</publishedContentId>\
+            <fileName>\uc0\u1058 \u1077 \u1093 \u1085 \u1080 \u1095 \u1077 \u1089 \u1082 \u1086 \u1077  \u1079 \u1072 \u1076 \u1072 \u1085 \u1080 \u1077 .docx</fileName>\
+            <docDescription>\uc0\u1058 \u1077 \u1093 \u1085 \u1080 \u1095 \u1077 \u1089 \u1082 \u1086 \u1077  \u1079 \u1072 \u1076 \u1072 \u1085 \u1080 \u1077 </docDescription>\
+            <contentId>01A25A8E722C7626865CF097947BDAB2</contentId>\
+            <fileSize>90550</fileSize>\
+            <fileFingerPrint>RTFDNjc4RkIyNDFDODhCNERFNDlFNzgyQ0M5RTc5QjYzRTgzRTk3QTQ5REQ4MTk4OUUwREFBMThBODVGNzRGNg==</fileFingerPrint>\
+        </attachmentInfo>\
+        <attachmentInfo>\
+            <publishedContentId>01A25A8E72C87CA786A3002CB6351E14</publishedContentId>\
+            <fileName>\uc0\u1055 \u1088 \u1086 \u1077 \u1082 \u1090  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 \u1072 .docx</fileName>\
+            <docDescription>\uc0\u1055 \u1088 \u1086 \u1077 \u1082 \u1090  \u1082 \u1086 \u1085 \u1090 \u1088 \u1072 \u1082 \u1090 \u1072 </docDescription>\
+            <contentId>01A25A8E72C87CA786A3002CB6351E14</contentId>\
+            <fileSize>38841</fileSize>\
+            <fileFingerPrint>OUE0MzEwM0NDQUFDNTVGQUZFNjg2QkIzOUJDMjEyRTY5MDkwQzREQUY2RTIwRTdFNkU2MjRGQ0E0MkI1NDRBRQ==</fileFingerPrint>\
+        </attachmentInfo>\
+    </attachmentsInfo>\
+    <printFormFieldsInfo>\
+        <revisionNumber>1</revisionNumber>\
+    </printFormFieldsInfo>\
+</ns8:cpElectronicContract>\
+}
