@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns8:cpElectronicContract schemeVersion="16.3" xmlns="http://zakupki.gov.ru/oos/CPtypes/1" xmlns:ns6="http://zakupki.gov.ru/oos/KOTypes/1" xmlns:ns5="http://zakupki.gov.ru/oos/EPtypes/1" xmlns:ns8="http://zakupki.gov.ru/oos/printform/1" xmlns:ns7="http://zakupki.gov.ru/oos/CETypes/1" xmlns:ns2="http://zakupki.gov.ru/oos/common/1" xmlns:ns4="http://zakupki.gov.ru/oos/types/1" xmlns:ns3="http://zakupki.gov.ru/oos/base/1">
+    <versionNumber>1</versionNumber>
+    <contractNumber>2026-15</contractNumber>
+    <docType>1</docType>
+    <mainDocInfo>
+        <id>64760431</id>
+    </mainDocInfo>
+    <customerInfo>
+        <ns2:regNum>01562000099</ns2:regNum>
+        <ns2:consRegistryNum>57208213</ns2:consRegistryNum>
+        <ns2:fullName>МИНИСТЕРСТВО ПО РЕГУЛИРОВАНИЮ КОНТРАКТНОЙ СИСТЕМЫ В СФЕРЕ ЗАКУПОК ПЕРМСКОГО КРАЯ</ns2:fullName>
+        <ns2:shortName>МИНИСТЕРСТВО ЗАКУПОК ПЕРМСКОГО КРАЯ</ns2:shortName>
+        <ns2:postAddress>614015, Пермский край, Пермь, Пермский край регион, Пермь город, Петропавловская улица, дом 56</ns2:postAddress>
+        <ns2:factAddress>Российская Федерация, 614000, Пермский край, Пермь г, Петропавловская ул, Д. 56</ns2:factAddress>
+        <ns2:INN>5902293851</ns2:INN>
+        <ns2:KPP>590201001</ns2:KPP>
+        <OKOPFInfo>
+            <ns3:code>75204</ns3:code>
+            <ns3:singularName>Государственные казенные учреждения субъектов Российской Федерации</ns3:singularName>
+        </OKOPFInfo>
+        <contactPersonInfo>
+            <ns2:lastName>Баталова</ns2:lastName>
+            <ns2:firstName>Оксана</ns2:firstName>
+            <ns2:middleName>Владимировна</ns2:middleName>
+        </contactPersonInfo>
+        <email>ovbatalova@mrks.permkrai.ru</email>
+        <contactPhone>8-342-2375009</contactPhone>
+        <customerAccountsDetailsInfo>
+            <customerAccountDetailsInfo>
+                <ns2:sid>283405664</ns2:sid>
+                <ns2:externalSid>e2ea80cd-daef-43ab-b6ef-af8687804c27</ns2:externalSid>
+                <ns2:accountType>02</ns2:accountType>
+                <ns2:personalAccountNumber>028331014</ns2:personalAccountNumber>
+                <ns2:creditOrgName>УФК по Пермскому краю</ns2:creditOrgName>
+                <ns2:detailsCreditOrgText>ОКЦ № 3 УГУ Банка России // УФК по Пермскому краю, г. Пермь</ns2:detailsCreditOrgText>
+                <ns2:bankAccountNumber>03221643570000005600</ns2:bankAccountNumber>
+                <ns2:bik>015773997</ns2:bik>
+                <ns2:corrAccountNumber>40102810145370000048</ns2:corrAccountNumber>
+            </customerAccountDetailsInfo>
+        </customerAccountsDetailsInfo>
+    </customerInfo>
+    <participantInfo>
+        <legalEntityRFInfo>
+            <fullName>ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ "НОВО-ЛЯДОВСКИЙ ИСТОЧНИК"</fullName>
+            <shortName>ООО "НОВО-ЛЯДОВСКИЙ ИСТОЧНИК"</shortName>
+            <INN>5903042924</INN>
+            <KPP>590401001</KPP>
+            <factAddress>614105, ПЕРМСКИЙ КРАЙ, Г. ПЕРМЬ, УЛ. 40-ЛЕТИЯ ПОБЕДЫ (НОВЫЕ ЛЯДЫ МКР.), Д. 2</factAddress>
+            <postAddress>614105, КРАЙ ПЕРМСКИЙ, Г ПЕРМЬ, - НОВЫЕ ЛЯДЫ, УЛ 40 ЛЕТ ПОБЕДЫ, 2</postAddress>
+            <email>mzh@voda59.ru</email>
+            <contactPhone>7 3422357575</contactPhone>
+            <informationPersonsInfo>
+                <informationPersonInfo>
+                    <nameInfo>
+                        <ns2:lastName>ВАСИЛЬЕВ</ns2:lastName>
+                        <ns2:firstName>АНДРЕЙ</ns2:firstName>
+                        <ns2:middleName>ВАСИЛЬЕВИЧ</ns2:middleName>
+                    </nameInfo>
+                    <INN>590583757746</INN>
+                    <position>ГЕНЕРАЛЬНЫЙ ДИРЕКТОР</position>
+                </informationPersonInfo>
+            </informationPersonsInfo>
+        </legalEntityRFInfo>
+        <contractorRegistryNum>19273367</contractorRegistryNum>
+        <participantAccountsDetailsInfo>
+            <electronicContractAccountsDetailsInfo>
+                <electronicContractAccountDetailsInfo>
+                    <ns2:sid>283405665</ns2:sid>
+                    <ns2:externalSid>238fae7b-4ab8-4c7a-b716-dc1e5be2e996</ns2:externalSid>
+                    <ns2:accountType>03</ns2:accountType>
+                    <ns2:creditOrgName>ВОЛГО-ВЯТСКИЙ БАНК ПАО СБЕРБАНК</ns2:creditOrgName>
+                    <ns2:detailsCreditOrgText>ВОЛГО-ВЯТСКИЙ БАНК ПАО СБЕРБАНК, г. Нижний Новгород</ns2:detailsCreditOrgText>
+                    <ns2:bankAccountNumber>40702810649490152421</ns2:bankAccountNumber>
+                    <ns2:bik>042202603</ns2:bik>
+                    <ns2:corrAccountNumber>30101810900000000603</ns2:corrAccountNumber>
+                    <ns2:counterparty160Name>ООО "НОВО-ЛЯДОВСКИЙ ИСТОЧНИК"</ns2:counterparty160Name>
+                    <organizationType>L</organizationType>
+                </electronicContractAccountDetailsInfo>
+            </electronicContractAccountsDetailsInfo>
+        </participantAccountsDetailsInfo>
+    </participantInfo>
+    <foundationInfo>
+        <placingWay>
+            <ns3:code>EA20</ns3:code>
+            <ns3:name>Электронный аукцион</ns3:name>
+        </placingWay>
+        <purchaseCode>262590229385159020100100050010000244</purchaseCode>
+        <purchaseNumber>0356500001426010604</purchaseNumber>
+        <protocolInfo>
+            <name>Протокол подведения итогов определения поставщика (подрядчика, исполнителя)</name>
+            <number>ИЭА1</number>
+            <publishDTInEIS>2026-12-08T00:00:00.000+03:00</publishDTInEIS>
+        </protocolInfo>
+    </foundationInfo>
+    <contractSubjectInfo>
+        <contractSubject>Поставка воды питьевой упакованной</contractSubject>
+        <productsInfo>
+            <productsInfoElectronicContract>
+                <productInfo>
+                    <sid>217302089</sid>
+                    <externalSid>6b85cdb2-6487-465b-9699-aad086fabb8a</externalSid>
+                    <protocolObjectSid>146528946</protocolObjectSid>
+                    <purchaseObjectSid>229301889</purchaseObjectSid>
+                    <purchaseObjectExternalSid>89aebb2a-eba8-4f38-bd1b-9059eabafa46</purchaseObjectExternalSid>
+                    <indexNum>1</indexNum>
+                    <name>Вода питьевая упакованная</name>
+                    <OKPD2Info>
+                        <ns3:OKPDCode>11.07.11.121</ns3:OKPDCode>
+                        <ns3:OKPDName>Воды природные питьевые упакованные негазированные</ns3:OKPDName>
+                    </OKPD2Info>
+                    <KTRUInfo>
+                        <ns3:code>11.07.11.000-00000002</ns3:code>
+                        <ns3:name>Вода питьевая упакованная</ns3:name>
+                        <ns3:versionId>354201</ns3:versionId>
+                        <ns3:versionNumber>4</ns3:versionNumber>
+                        <characteristics>
+                            <characteristicsUsingReferenceInfo>
+                                <ns2:sid>478528277</ns2:sid>
+                                <ns2:externalSid>1c125d6b-32ac-4c01-857c-38b3d0b038b1</ns2:externalSid>
+                                <ns2:notificationSid>345202294</ns2:notificationSid>
+                                <ns2:notificationExternalSid>6cfeb2ee-011f-42ff-bf2d-ecace0c74b3d</ns2:notificationExternalSid>
+                                <ns2:code>afb385a6-6</ns2:code>
+                                <ns2:name>Объем</ns2:name>
+                                <ns2:type>2</ns2:type>
+                                <ns2:kind>2</ns2:kind>
+                                <ns2:values>
+                                    <ns2:value>
+                                        <ns2:sid>529693897</ns2:sid>
+                                        <ns2:externalSid>03b051bf-3449-4e5b-9912-582ed0ca7b92</ns2:externalSid>
+                                        <ns2:notificationSid>446155060</ns2:notificationSid>
+                                        <ns2:notificationExternalSid>68d652c7-92b0-44ce-998d-eb7132545145</ns2:notificationExternalSid>
+                                        <ns2:codeCharacteristicValue>309d3058-7</ns2:codeCharacteristicValue>
+                                        <ns2:OKEI>
+                                            <ns3:code>112</ns3:code>
+                                            <ns3:nationalCode>Л; ДМ3</ns3:nationalCode>
+                                            <ns3:name>Литр; кубический дециметр</ns3:name>
+                                        </ns2:OKEI>
+                                        <ns2:valueFormat>N</ns2:valueFormat>
+                                        <ns2:valueSet>
+                                            <ns2:concreteValue>19</ns2:concreteValue>
+                                        </ns2:valueSet>
+                                    </ns2:value>
+                                </ns2:values>
+                            </characteristicsUsingReferenceInfo>
+                            <characteristicsUsingReferenceInfo>
+                                <ns2:sid>478528279</ns2:sid>
+                                <ns2:externalSid>9d66f464-62d0-4b1f-a1f8-e2cc32f379ef</ns2:externalSid>
+                                <ns2:notificationSid>345202292</ns2:notificationSid>
+                                <ns2:notificationExternalSid>c504df9b-d3ca-43f9-8251-91a8a5efcac2</ns2:notificationExternalSid>
+                                <ns2:code>a99f8b88-e</ns2:code>
+                                <ns2:name>Тип воды питьевой по степени газации</ns2:name>
+                                <ns2:type>1</ns2:type>
+                                <ns2:kind>2</ns2:kind>
+                                <ns2:values>
+                                    <ns2:value>
+                                        <ns2:sid>529693899</ns2:sid>
+                                        <ns2:externalSid>14a5efc4-f600-43eb-b5a4-d8e21e92de43</ns2:externalSid>
+                                        <ns2:notificationSid>446155058</ns2:notificationSid>
+                                        <ns2:notificationExternalSid>771633cc-8637-4f22-ba74-5c5313a8cb0c</ns2:notificationExternalSid>
+                                        <ns2:codeCharacteristicValue>6198100c-d</ns2:codeCharacteristicValue>
+                                        <ns2:qualityDescription>Негазированная</ns2:qualityDescription>
+                                    </ns2:value>
+                                </ns2:values>
+                            </characteristicsUsingReferenceInfo>
+                            <characteristicsUsingReferenceInfo>
+                                <ns2:sid>478528278</ns2:sid>
+                                <ns2:externalSid>47685ed4-34f0-47ad-89f4-0fc3fe06bacc</ns2:externalSid>
+                                <ns2:notificationSid>345202291</ns2:notificationSid>
+                                <ns2:notificationExternalSid>c238a2ab-d4ba-43c5-abc5-e29d85c11180</ns2:notificationExternalSid>
+                                <ns2:code>ce1a6bcf-3</ns2:code>
+                                <ns2:name>Вид воды</ns2:name>
+                                <ns2:type>1</ns2:type>
+                                <ns2:kind>1</ns2:kind>
+                                <ns2:values>
+                                    <ns2:value>
+                                        <ns2:sid>529693898</ns2:sid>
+                                        <ns2:externalSid>caf4114f-cb10-44d7-9f7d-e31b1aa5f407</ns2:externalSid>
+                                        <ns2:notificationSid>446155057</ns2:notificationSid>
+                                        <ns2:notificationExternalSid>963f82b7-c826-498f-9252-5ba115c04ba3</ns2:notificationExternalSid>
+                                        <ns2:codeCharacteristicValue>a0ca9929-c</ns2:codeCharacteristicValue>
+                                        <ns2:qualityDescription>Питьевая</ns2:qualityDescription>
+                                    </ns2:value>
+                                </ns2:values>
+                            </characteristicsUsingReferenceInfo>
+                            <characteristicsUsingReferenceInfo>
+                                <ns2:sid>478528280</ns2:sid>
+                                <ns2:externalSid>3dadfa82-e7d5-4e67-9abe-04ddf9fc0b01</ns2:externalSid>
+                                <ns2:notificationSid>345202293</ns2:notificationSid>
+                                <ns2:notificationExternalSid>d67e6ba6-cd8a-4da5-850b-1710bdef7e09</ns2:notificationExternalSid>
+                                <ns2:code>1f717e43-1</ns2:code>
+                                <ns2:name>Тип воды питьевой</ns2:name>
+                                <ns2:type>1</ns2:type>
+                                <ns2:kind>2</ns2:kind>
+                                <ns2:values>
+                                    <ns2:value>
+                                        <ns2:sid>529693900</ns2:sid>
+                                        <ns2:externalSid>e6265ea7-849b-496a-bdbb-b727e4253c72</ns2:externalSid>
+                                        <ns2:notificationSid>446155059</ns2:notificationSid>
+                                        <ns2:notificationExternalSid>266c6b3f-4e96-49b8-9ed7-4b4b76b1d5c0</ns2:notificationExternalSid>
+                                        <ns2:codeCharacteristicValue>f35abca4-5</ns2:codeCharacteristicValue>
+                                        <ns2:qualityDescription>Природная</ns2:qualityDescription>
+                                    </ns2:value>
+                                </ns2:values>
+                            </characteristicsUsingReferenceInfo>
+                        </characteristics>
+                    </KTRUInfo>
+                    <hierarchyType>ND</hierarchyType>
+                    <type>PRODUCT</type>
+                    <OKEIInfo>
+                        <ns3:code>796</ns3:code>
+                        <ns3:nationalCode>ШТ</ns3:nationalCode>
+                        <ns3:name>Штука</ns3:name>
+                    </OKEIInfo>
+                    <price>199.45</price>
+                    <originCountryInfo>
+                        <ns3:countryCode>643</ns3:countryCode>
+                        <ns3:countryFullName>Российская Федерация</ns3:countryFullName>
+                    </originCountryInfo>
+                    <VATRateInfo>
+                        <ns3:VATCode>R5</ns3:VATCode>
+                        <ns3:VATName>5%</ns3:VATName>
+                    </VATRateInfo>
+                    <isProhibitionForeignPurchaseObjects>false</isProhibitionForeignPurchaseObjects>
+                    <registrationNumbersInfo>
+                        <ns2:registrationNumberInfo>
+                            <ns2:sid>89999000000</ns2:sid>
+                            <ns2:externalSid>0888a5d5-80c3-4526-b849-83258ca0597d</ns2:externalSid>
+                            <ns2:originCountryInfo>
+                                <ns3:countryCode>643</ns3:countryCode>
+                                <ns3:countryFullName>Российская Федерация</ns3:countryFullName>
+                            </ns2:originCountryInfo>
+                            <ns2:registrationNumber>6789</ns2:registrationNumber>
+                        </ns2:registrationNumberInfo>
+                    </registrationNumbersInfo>
+                </productInfo>
+                <quantityUndefined>true</quantityUndefined>
+            </productsInfoElectronicContract>
+        </productsInfo>
+    </contractSubjectInfo>
+    <contractConditionsInfo>
+        <contractExecutionTermsInfo>
+            <notRelativeTermsInfo>
+                <isFromConclusionDate>true</isFromConclusionDate>
+                <endDate>2028-12-31</endDate>
+            </notRelativeTermsInfo>
+        </contractExecutionTermsInfo>
+        <stagesInfo>
+            <stageInfo>
+                <sid>61005776</sid>
+                <externalSid>93df8bbe-363c-483f-b8d0-edb7d8fe70e1</externalSid>
+                <purchaseStageSid>23159291</purchaseStageSid>
+                <purchaseStageExternalSid>14401883_0</purchaseStageExternalSid>
+                <termsInfo>
+                    <notRelativeTermsInfo>
+                        <isFromConclusionDate>true</isFromConclusionDate>
+                        <endDate>2028-12-31</endDate>
+                    </notRelativeTermsInfo>
+                </termsInfo>
+                <paymentsSumInfo>
+                    <paymentsSum>295936.00</paymentsSum>
+                    <advancePaymentSumInfo>
+                        <sum>0.00</sum>
+                        <sumInPercents>0.0</sumInPercents>
+                    </advancePaymentSumInfo>
+                    <budgetFinancingsInfo>
+                        <sid>78214090</sid>
+                        <KBK>83301139100000090244</KBK>
+                        <paymentYearsInfo>
+                            <paymentYearInfo>
+                                <paymentYear>2027</paymentYear>
+                                <paymentSum>154401.00</paymentSum>
+                            </paymentYearInfo>
+                            <paymentYearInfo>
+                                <paymentYear>2028</paymentYear>
+                                <paymentSum>141535.00</paymentSum>
+                            </paymentYearInfo>
+                        </paymentYearsInfo>
+                    </budgetFinancingsInfo>
+                </paymentsSumInfo>
+            </stageInfo>
+        </stagesInfo>
+        <deliveryPlaceInfo>
+            <byGARInfo>
+                <ns2:sid>48884005</ns2:sid>
+                <ns2:countryInfo>
+                    <ns3:countryCode>643</ns3:countryCode>
+                    <ns3:countryFullName>Российская Федерация</ns3:countryFullName>
+                </ns2:countryInfo>
+                <ns2:GARInfo>
+                    <ns2:GARGuid>da01144e-2495-4618-95ec-5a1bb4578ba1</ns2:GARGuid>
+                    <ns2:GARAddress>край Пермский, г.о. Пермский, г. Пермь, ул. Петропавловская, д. 56</ns2:GARAddress>
+                </ns2:GARInfo>
+                <ns2:deliveryPlace>614000, Пермский край, город Пермь, улица Петропавловская, дом 56</ns2:deliveryPlace>
+            </byGARInfo>
+        </deliveryPlaceInfo>
+        <contractGuaranteeInfo>
+            <isContractGuarantee>true</isContractGuarantee>
+            <part>10.0</part>
+            <amount>29593.60</amount>
+            <procedureInfo>Обеспечение исполнения контракта предоставляется в порядке, с соблюдением требований, предусмотренных статьей 96 Федерального закона № 44-ФЗ. Исполнение контракта может обеспечиваться предоставлением независимой гарантии, соответствующей требованиям статьи 45 Федерального закона № 44-ФЗ, или внесением денежных средств на указанный заказчиком счет, на котором в соответствии с законодательством Российской Федерации учитываются операции со средствами, поступающими заказчику. Способ обеспечения исполнения контракта, срок действия независимой гарантии определяются в соответствии с требованиями Федерального закона № 44-ФЗ участником закупки, с которым заключается контракт, самостоятельно. При этом срок действия независимой гарантии должен превышать предусмотренный контрактом срок исполнения обязательств, которые должны быть обеспечены такой независимой гарантией, не менее чем на один месяц, в том числе в случае его изменения в соответствии со статьей 95 Федерального закона № 44-ФЗ</procedureInfo>
+            <isAntidumping>true</isAntidumping>
+        </contractGuaranteeInfo>
+        <otherConditionsInfo>
+            <oneSideRejection>true</oneSideRejection>
+        </otherConditionsInfo>
+        <isExecutionStagesTerms>true</isExecutionStagesTerms>
+    </contractConditionsInfo>
+    <contractFinancingInfo>
+        <financingSourcesInfo>
+            <budgetFinancingsInfo>
+                <budgetInfo>
+                    <ns3:code>56020359</ns3:code>
+                    <ns3:name>Бюджет Пермского края</ns3:name>
+                </budgetInfo>
+                <budgetLevel>20</budgetLevel>
+            </budgetFinancingsInfo>
+            <bankSupportContractRequiredInfo>
+                <ns2:bankSupportContractRequired>false</ns2:bankSupportContractRequired>
+            </bankSupportContractRequiredInfo>
+        </financingSourcesInfo>
+        <contractPriceInfo>
+            <priceType>MP</priceType>
+            <price>295936.00</price>
+            <currencyInfo>
+                <ns3:code>RUB</ns3:code>
+                <ns3:name>РОССИЙСКИЙ РУБЛЬ</ns3:name>
+            </currencyInfo>
+        </contractPriceInfo>
+        <paymentProcedureInfo>
+            <holdCashCondition>false</holdCashCondition>
+            <amountsReducedByTaxes>false</amountsReducedByTaxes>
+        </paymentProcedureInfo>
+        <paymentsInfo>
+            <paymentYearsInfo>
+                <paymentYearInfo>
+                    <paymentYear>2027</paymentYear>
+                    <paymentSum>154401.00</paymentSum>
+                </paymentYearInfo>
+                <paymentYearInfo>
+                    <paymentYear>2028</paymentYear>
+                    <paymentSum>141535.00</paymentSum>
+                </paymentYearInfo>
+                <paymentsSum>295936.00</paymentsSum>
+            </paymentYearsInfo>
+        </paymentsInfo>
+    </contractFinancingInfo>
+    <attachmentsInfo>
+        <attachmentInfo>
+            <publishedContentId>01A25A8E722C7626865CF097947BDAB2</publishedContentId>
+            <fileName>Техническое задание.docx</fileName>
+            <docDescription>Техническое задание</docDescription>
+            <contentId>01A25A8E722C7626865CF097947BDAB2</contentId>
+            <fileSize>90550</fileSize>
+            <fileFingerPrint>RTFDNjc4RkIyNDFDODhCNERFNDlFNzgyQ0M5RTc5QjYzRTgzRTk3QTQ5REQ4MTk4OUUwREFBMThBODVGNzRGNg==</fileFingerPrint>
+        </attachmentInfo>
+        <attachmentInfo>
+            <publishedContentId>01A25A8E72C87CA786A3002CB6351E14</publishedContentId>
+            <fileName>Проект контракта.docx</fileName>
+            <docDescription>Проект контракта</docDescription>
+            <contentId>01A25A8E72C87CA786A3002CB6351E14</contentId>
+            <fileSize>38841</fileSize>
+            <fileFingerPrint>OUE0MzEwM0NDQUFDNTVGQUZFNjg2QkIzOUJDMjEyRTY5MDkwQzREQUY2RTIwRTdFNkU2MjRGQ0E0MkI1NDRBRQ==</fileFingerPrint>
+        </attachmentInfo>
+    </attachmentsInfo>
+    <printFormFieldsInfo>
+        <revisionNumber>1</revisionNumber>
+    </printFormFieldsInfo>
+</ns8:cpElectronicContract>
